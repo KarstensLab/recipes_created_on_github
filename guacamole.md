@@ -1,9 +1,9 @@
 # Guacamole
 ## Ingredients
-*avocado  
-*lime  
-*salt  
-*garlic  
+* avocado  
+* lime  
+* salt  
+* garlic  
 ## Instructions
 Peel and pit the avocodo.
 Scoop out the flesh of the avocado.
